@@ -1,0 +1,8 @@
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\bin\Debug\hi.exe.config
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\bin\Debug\hi.exe
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\bin\Debug\hi.pdb
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\obj\Debug\hi.csproj.AssemblyReference.cache
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\obj\Debug\hi.csproj.CoreCompileInputs.cache
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\obj\Debug\hi.exe
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\obj\Debug\hi.pdb
+C:\Users\pfabi.LEOBARDO.001\OneDrive\Escritorio\trabajo del profe\hi\hi\obj\Debug\hi.exe.config
